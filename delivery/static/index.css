@@ -1,0 +1,97 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background Image with Blur */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Blurred Background Layer */
+body::before {
+    content: "";
+    position: fixed;
+    top: -20px;
+    left: -20px;
+    width: calc(100% + 40px);
+    height: calc(100% + 40px);
+
+    background: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836")
+                center center/cover no-repeat;
+
+    filter: blur(8px);
+    z-index: -2;
+}
+
+/* Dark Overlay */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: -1;
+}
+
+/* Main Heading */
+h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.5);
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Tagline */
+.tagline {
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+    color: #fff8e1;
+}
+
+/* Buttons */
+a {
+    text-decoration: none;
+    background: #ff6f00;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+
+    padding: 14px 35px;
+    border-radius: 30px;
+
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+
+    width: 220px;
+}
+
+a:hover {
+    background: #ff9800;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

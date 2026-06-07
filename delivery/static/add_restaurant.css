@@ -1,0 +1,104 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4")
+                center/cover no-repeat;
+    position: relative;
+}
+
+/* Blur Effect */
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: inherit;
+    filter: blur(8px);
+    transform: scale(1.1);
+    z-index: -2;
+}
+
+/* Dark Overlay */
+body::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: -1;
+}
+
+/* Form Container */
+form {
+    background: rgba(255,255,255,0.95);
+    padding: 40px;
+    border-radius: 15px;
+    width: 400px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* Heading */
+form::before {
+    content: "🍽️ Add New Restaurant";
+    display: block;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff5722;
+    margin-bottom: 25px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #ff5722;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 14px;
+    background: #ff5722;
+    color: white;
+    border: none;
+    border-radius: 8px;
+
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e64a19;
+    transform: translateY(-2px);
+}

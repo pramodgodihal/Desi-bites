@@ -1,0 +1,31 @@
+.error-box{
+    position:relative;
+    z-index:1;
+    background:rgba(255,255,255,0.95);
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.error-box p{
+    color:#555;
+    font-size:1.2rem;
+    margin-top:15px;
+}
+
+.error-box a{
+    display:inline-block;
+    text-decoration:none;
+    background:#ff5722;
+    color:white;
+    padding:12px 25px;
+    border-radius:25px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.error-box a:hover{
+    background:#e64a19;
+    transform:translateY(-3px);
+}

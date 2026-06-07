@@ -1,0 +1,132 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fa;
+    text-align: center;
+    padding: 40px;
+}
+
+/* Checkout Heading */
+h1 {
+    color: #ff5722;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+/* Welcome Message */
+h2 {
+    color: #333;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* Table */
+table {
+    width: 60%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+thead {
+    background-color: #ff5a1f;
+    color: white;
+}
+
+th,
+td {
+    padding: 16px;
+    border: 1px solid #ddd;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Alternate rows */
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #eef6ff;
+}
+
+/* Total Price */
+.summary {
+    margin-top: 30px;
+}
+
+.summary h3 {
+    font-size: 32px;
+    color: green;
+    font-weight: bold;
+}
+
+/* Payment Button */
+.payment {
+    margin-top: 20px;
+}
+
+#rzp-button {
+    background-color: #ff7a00;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-size: 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#rzp-button:hover {
+    background-color: #e66b00;
+    transform: scale(1.05);
+}
+
+/* Error Message */
+p {
+    color: red;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    table {
+        width: 95%;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    th,
+    td {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .summary h3 {
+        font-size: 24px;
+    }
+
+    #rzp-button {
+        width: 90%;
+        font-size: 18px;
+    }
+}
